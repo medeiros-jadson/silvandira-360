@@ -1,0 +1,49 @@
+{
+  "name": "Silvandira 360º",
+  "short_name": "Silvandira 360",
+  "description": "Centro Inteligente de Gestão Escolar",
+  "start_url": "/dashboard",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f4f4f5",
+  "theme_color": "#0f766e",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/silvandira-mark.svg",
+      "sizes": "96x96",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Dashboard",
+      "short_name": "Dashboard",
+      "description": "Indicadores executivos",
+      "url": "/dashboard",
+      "icons": [{ "src": "/silvandira-mark.svg", "sizes": "96x96", "type": "image/svg+xml" }]
+    },
+    {
+      "name": "Portal da Família",
+      "short_name": "Família",
+      "description": "Notas, frequência e comunicados",
+      "url": "/portal-familia",
+      "icons": [{ "src": "/silvandira-mark.svg", "sizes": "96x96", "type": "image/svg+xml" }]
+    },
+    {
+      "name": "Portal do Professor",
+      "short_name": "Professor",
+      "description": "Turmas, registros e relatórios",
+      "url": "/portal-professor",
+      "icons": [{ "src": "/silvandira-mark.svg", "sizes": "96x96", "type": "image/svg+xml" }]
+    },
+    {
+      "name": "Silva IA",
+      "short_name": "Silva IA",
+      "description": "Assistente virtual",
+      "url": "/assistente-silva-ia",
+      "icons": [{ "src": "/silvandira-mark.svg", "sizes": "96x96", "type": "image/svg+xml" }]
+    }
+  ]
+}

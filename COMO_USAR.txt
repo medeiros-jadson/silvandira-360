@@ -1,0 +1,24 @@
+﻿SILVANDIRA 360º - CÓDIGO FONTE COMPLETO
+
+Este pacote contém todos os códigos fonte do projeto:
+- src/ com todas as páginas, componentes, dados, tipos, hooks e libs
+- public/ com assets, manifest PWA, service worker e página offline
+- supabase/schema.sql com a estrutura de banco preparada
+- package.json, pnpm-lock.yaml e arquivos de configuração
+- start-silvandira-dev.bat para rodar localmente no Windows
+
+COMO RODAR NO COMPUTADOR
+1. Extraia este ZIP.
+2. Abra a pasta silvandira-360.
+3. Instale as dependências com pnpm install, se tiver Node/pnpm configurados.
+4. Rode pnpm dev ou use start-silvandira-dev.bat.
+5. Acesse http://localhost:3000/login.
+
+PARA PUBLICAR PARA TODOS
+1. Suba esta pasta para um repositório GitHub.
+2. Crie o projeto no Supabase e rode supabase/schema.sql.
+3. Publique na Vercel como projeto Next.js.
+4. Configure as variáveis do .env.example na Vercel.
+
+OBSERVAÇÃO
+node_modules e .next não foram incluídas porque não são código fonte. Elas são geradas automaticamente durante instalação e build.
